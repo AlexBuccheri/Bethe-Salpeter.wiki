@@ -8,6 +8,7 @@
 * Add some form of unit testing framework
 * Write an API such that it works with Alex's DPhil tight-binding code and other codes: Once data is read in, then put into objects of derived types 
 * Wrap some MPI calls, in the same way Alex has done with DL_POLY. Also would like to make it compatible with DFTB+'s MPIFX library/wrappings. 
+* Set up CI and build testing 
 
 ## Extending Functionality and Improving the Physics
 * Look at a general way of obtaining basis functions and/or two-centre integrals
