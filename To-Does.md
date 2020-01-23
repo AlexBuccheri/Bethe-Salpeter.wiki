@@ -1,6 +1,7 @@
 # To Does 
 
 ## Initial 
+* **create API**
 * Create modules and only retain subroutines that work/are utilised by the code
 * Write derived types 
 * Add assert module with preprocessing 
